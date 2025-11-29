@@ -1,7 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Data;
-using System.Data.Linq;
 using System.Data.Odbc;
 using System.Data.OleDb;
 using System.IO;
@@ -22,7 +21,7 @@ namespace Converter
         }
 
         // Создание таблицы файла базы данных
-        public override void Create()//List <DbfField> structure, string nameTbl)
+        public override void Create()
         {
             DirectoryInfo dir = new DirectoryInfo(DirPath);
             dir.Create();

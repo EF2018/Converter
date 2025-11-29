@@ -25,6 +25,9 @@ namespace Converter
             typeMap[typeof(string)] = SqlDbType.VarChar;
             typeMap[typeof(int)] = SqlDbType.Int;
             typeMap[typeof(double)] = SqlDbType.Float;
+            typeMap[typeof(float)] = SqlDbType.Float;
+            typeMap[typeof(Single)] = SqlDbType.Real;
+            typeMap[typeof(decimal)] = SqlDbType.Decimal;
 
             ///...и т.д.
             return typeMap;

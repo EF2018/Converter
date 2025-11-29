@@ -58,6 +58,9 @@ namespace Converter
             typeMap[typeof(string)] = OdbcType.Char;
             typeMap[typeof(int)] = OdbcType.Int;
             typeMap[typeof(double)] = OdbcType.Double;
+            typeMap[typeof(float)] = OdbcType.Double;
+            typeMap[typeof(decimal)] = OdbcType.Decimal;
+            typeMap[typeof(Single)] = OdbcType.Real;
             ///... и т.д.
             return typeMap;
         }

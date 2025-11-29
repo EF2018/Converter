@@ -4,7 +4,6 @@ using System.Data;
 using System.Data.SqlClient;
 using System.Windows.Forms;
 using System.Collections.Generic;
-using System.Data.Linq;
 
 namespace Converter
 {
@@ -25,7 +24,6 @@ namespace Converter
             Cmd = Conn.CreateCommand();
             MyDataSet = new DataSet();
         }
-
 
         public override void Create()
         {

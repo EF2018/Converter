@@ -8,7 +8,6 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using System.Data.Odbc;
-using System.Data.Linq;
 using System.Reflection;
 
 namespace Converter
@@ -25,6 +24,11 @@ namespace Converter
         public void InitExistingBase()
         {
             MyDataSet.ReadXml(DirPath + "\\" + BaseName + "_sheme.xsd");
+        }
+
+        public void InitExistingBase(string pathBaseXsdSheme)
+        {
+            MyDataSet.ReadXml(pathBaseXsdSheme);
         }
 
         public virtual void Create() { }
